@@ -4,8 +4,7 @@ Predicts a stock's next-day return from price and volume history, then converts 
 ## Files
 - train_stock.py: builds features, compares Ridge and random forest, saves the model
 - predict_stock.py: predicts the next close
-- models/stock_model.pkl: sample model (AAPL)
-- data/: put all_stocks_5yr.csv here
+- stock_model.pkl: sample model (AAPL)
 
 ## Setup (Python 3.12+)
     pip install -r requirements.txt kaggle
